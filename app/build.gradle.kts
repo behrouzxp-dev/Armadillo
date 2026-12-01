@@ -101,7 +101,7 @@ dependencies {
     implementation(project(":game-core"))
 
     // Compose BOM keeps every androidx.compose artifact on one tested version.
-    implementation(platform("androidx.compose:compose-bom:2026.09.00"))
+    implementation(platform("androidx.compose:compose-bom:2026.11.01"))
     implementation("androidx.activity:activity-compose:1.13.0")
     implementation("androidx.compose.ui:ui")
     implementation("androidx.compose.ui:ui-graphics")
@@ -115,7 +115,7 @@ dependencies {
     testImplementation("junit:junit:4.13.2")
     // AGP does not inherit the implementation() BOM constraint into the
     // androidTest runtime classpath used by lint, so declare it explicitly.
-    androidTestImplementation(platform("androidx.compose:compose-bom:2026.09.00"))
+    androidTestImplementation(platform("androidx.compose:compose-bom:2026.11.01"))
     androidTestImplementation("androidx.test:runner:1.6.2")
     androidTestImplementation("androidx.test.ext:junit:1.2.1")
     androidTestImplementation("androidx.test.espresso:espresso-core:3.6.1")
